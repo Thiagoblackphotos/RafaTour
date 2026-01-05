@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafa Tour - Viagens Econômicas e Aventuras</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="#">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <span class="logo-icon"></span>
+                    <span class="logo-text">Rafa <span class="logo-highlight">Tour</span></span>
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#pacotes" class="nav-link">Pacotes</a></li>
+                    <li><a href="#destinos" class="nav-link">Destinos</a></li>
+                    <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <a href="#pacotes" class="btn-primary">Explorar Viagens</a>
+                    <button class="menu-toggle" id="menuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Slider -->
+<section class="hero-slider" id="home">
+    <div class="slider-container">
+        <div class="slider-wrapper">
+            <!-- Slide 1 -->
+            <div class="slide active">
+                <div class="slide-content">
+                    <h2 class="slide-title">Aventuras de <span class="text-cyan">Bate e Volta</span></h2>
+                    <p class="slide-description">Descubra lugares incríveis sem gastar muito! Viagens curtas que cabem no seu bolso.</p>
+                    <a href="#destinos" class="btn-slider">Ver Destinos <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="slide-image">
+                    <!-- Imagem 1 do slider -->
+                    <img src="/imagens/aparecidaDoNorte.jfif" alt="Aventura de bate e volta" class="slide-img">
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+            
+            <!-- Slide 2 -->
+            <div class="slide">
+                <div class="slide-content">
+                    <h2 class="slide-title">Feriados <span class="text-cyan">Prolongados</span></h2>
+                    <p class="slide-description">Aproveite cada feriado com roteiros especiais! Mochile pela natureza ou relaxe em praias paradisíacas.</p>
+                    <a href="#pacotes" class="btn-slider">Ver Pacotes <i class="fas fa-suitcase-rolling"></i></a>
+                </div>
+                <div class="slide-image">
+                    <!-- Imagem 2 do slider -->
+                    <img src="/imagens/ilhaBela2.jfif" alt="Feriados prolongados" class="slide-img">
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+            
+            <!-- Slide 3 -->
+            <div class="slide">
+                <div class="slide-content">
+                    <h2 class="slide-title">Viagens para <span class="text-cyan">Casais</span></h2>
+                    <p class="slide-description">Roteiros românticos e econômicos! Crie memórias inesquecíveis sem pesar no orçamento.</p>
+                    <a href="#destinos" class="btn-slider">Destinos Românticos <i class="fas fa-heart"></i></a>
+                </div>
+                <div class="slide-image">
+                    <!-- Imagem 3 do slider -->
+                    <img src="/imagens/rioDeJaneiro.jfif" alt="Viagens para casais" class="slide-img">
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Controles do Slider -->
+        <div class="slider-controls">
+            <button class="slider-prev" id="prevSlide">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="slider-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+            <button class="slider-next" id="nextSlide">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </div>
+</section>
+
+    <!-- Sobre -->
+    <section class="section about-section" id="sobre">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Conheça a Rafa Tour</span>
+                <h2 class="section-title">Por que viajar com a gente?</h2>
+                <p class="section-description">Somos especialistas em viagens econômicas que não economizam na diversão!</p>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <h3>Preços que cabem no bolso</h3>
+                    <p>Nossos pacotes são feitos para quem quer curtir sem gastar uma fortuna. A aventura ideal com o preço justo!</p>
+                </div>
+                
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Roteiros dinâmicos</h3>
+                    <p>De bate e volta a feriados prolongados, criamos experiências intensas e memoráveis em pouco tempo.</p>
+                </div>
+                
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Para casais e aventureiros</h3>
+                    <p>Seja um encontro romântico ou uma aventura com amigos, temos o roteiro perfeito para cada momento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinos -->
+<section class="section destinations-section" id="destinos">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-subtitle">Explore nosso catálogo</span>
+            <h2 class="section-title">Destinos Imperdíveis</h2>
+            <p class="section-description">Lugares incríveis com datas de saída e valores que vão te surpreender!</p>
+        </div>
+        
+        <div class="destinations-grid">
+            <!-- Destino 1 -->
+            <div class="destination-card">
+                <div class="destination-image">
+                    <img src="/imagens/aparecidaDoNorte.jfif" alt="Aparecida do Norte" class="destination-img">
+                    <div class="destination-badge">Mais Procurado</div>
+                </div>
+                <div class="destination-content">
+                    <h3 class="destination-title">Aparecida do norte</h3>
+                    <p class="destination-description">Cachoeiras, mirantes e natureza pura! Aventura de 1 dia com guia especializado.</p>
+                    
+                    <div class="destination-info">
+                        <div class="info-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Próxima saída: 15/10</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Bate e Volta</span>
+                        </div>
+                    </div>
+                    
+                    <div class="destination-price">
+                        <div class="price-main">
+                            <span class="price-value">R$ 189</span>
+                            <span class="price-person">/pessoa</span>
+                        </div>
+                        <div class="price-details">Em até 6x sem juros</div>
+                    </div>
+                    
+                    <div class="destination-payment">
+                        <i class="fas fa-credit-card"></i>
+                        <span>Aceitamos: Cartão, PIX, Transferência</span>
+                    </div>
+                    
+                    <a href="#contato" class="btn-destination">Reservar Agora</a>
+                </div>
+            </div>
+            
+            <!-- Destino 2 -->
+            <div class="destination-card">
+                <div class="destination-image">
+                    <img src="/imagens/ilhaBela2.jfif" alt="Ilha Bela" class="destination-img">
+                </div>
+                <div class="destination-content">
+                    <h3 class="destination-title">Ilha Bela</h3>
+                    <p class="destination-description">Passeio de barco, snorkeling e almoço incluso! Feriado prolongado de 3 dias.</p>
+                    
+                    <div class="destination-info">
+                        <div class="info-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Próxima saída: 12/11</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <span>3 dias / 2 noites</span>
+                        </div>
+                    </div>
+                    
+                    <div class="destination-price">
+                        <div class="price-main">
+                            <span class="price-value">R$ 449</span>
+                            <span class="price-person">/pessoa</span>
+                        </div>
+                        <div class="price-details">PIX com 10% off</div>
+                    </div>
+                    
+                    <div class="destination-payment">
+                        <i class="fas fa-credit-card"></i>
+                        <span>Aceitamos: Cartão, PIX, Transferência</span>
+                    </div>
+                    
+                    <a href="#contato" class="btn-destination">Quero Ir!</a>
+                </div>
+            </div>
+            
+            <!-- Destino 3 -->
+            <div class="destination-card">
+                <div class="destination-image">
+                    <img src="/imagens/rioDeJaneiro.jfif" alt="Rio de Janeiro" class="destination-img">
+                    <div class="destination-badge">Para Casais</div>
+                </div>
+                <div class="destination-content">
+                    <h3 class="destination-title">Rio de janeiro</h3>
+                    <p class="destination-description">Lareira, café da manhã na cama e trilhas privativas! Pacote especial para casais.</p>
+                    
+                    <div class="destination-info">
+                        <div class="info-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Próxima saída: 20/10</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <span>2 dias / 1 noite</span>
+                        </div>
+                    </div>
+                    
+                    <div class="destination-price">
+                        <div class="price-main">
+                            <span class="price-value">R$ 329</span>
+                            <span class="price-person">/casal</span>
+                        </div>
+                        <div class="price-details">À vista no PIX: R$ 296</div>
+                    </div>
+                    
+                    <div class="destination-payment">
+                        <i class="fas fa-credit-card"></i>
+                        <span>Aceitamos: Cartão, PIX, Transferência</span>
+                    </div>
+                    
+                    <a href="#contato" class="btn-destination">Surpreender!</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Pacotes -->
+    <section class="section packages-section" id="pacotes">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Escolha seu estilo</span>
+                <h2 class="section-title">Tipos de Pacotes</h2>
+                <p class="section-description">Temos opções para todos os gostos e orçamentos!</p>
+            </div>
+            
+            <div class="packages-tabs">
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-tab="bate-volta">Bate e Volta</button>
+                    <button class="tab-btn" data-tab="feriado">Feriados</button>
+                    <button class="tab-btn" data-tab="casal">Para Casais</button>
+                    <button class="tab-btn" data-tab="aventura">Aventura Extrema</button>
+                </div>
+                
+                <div class="tabs-content">
+                    <div class="tab-pane active" id="bate-volta">
+                        <div class="package-details">
+                            <h3>Viagens de 1 Dia</h3>
+                            <p>Perfeitas para quem tem pouco tempo mas muita vontade de aventura! Saímos cedo e voltamos ao final do dia com histórias incríveis.</p>
+                            <ul class="package-features">
+                                <li><i class="fas fa-check-circle"></i> Saídas aos sábados e domingos</li>
+                                <li><i class="fas fa-check-circle"></i> Transporte incluso</li>
+                                <li><i class="fas fa-check-circle"></i> Guia local especializado</li>
+                                <li><i class="fas fa-check-circle"></i> A partir de R$ 99</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane" id="feriado">
+                        <div class="package-details">
+                            <h3>Feriados Prolongados</h3>
+                            <p>Aproveite cada feriadão! Pacotes de 3 a 5 dias com hospedagem, refeições e atividades inclusas.</p>
+                            <ul class="package-features">
+                                <li><i class="fas fa-check-circle"></i> Hospedagem em pousadas charmosas</li>
+                                <li><i class="fas fa-check-circle"></i> Café da manhã incluso</li>
+                                <li><i class="fas fa-check-circle"></i> Roteiros otimizados</li>
+                                <li><i class="fas fa-check-circle"></i> A partir de R$ 399</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane" id="casal">
+                        <div class="package-details">
+                            <h3>Pacotes Românticos</h3>
+                            <p>Experiências exclusivas para casais! Jantares à luz de velas, passeios privativos e momentos inesquecíveis.</p>
+                            <ul class="package-features">
+                                <li><i class="fas fa-check-circle"></i> Hospedagem com upgrade</li>
+                                <li><i class="fas fa-check-circle"></i> Experiências exclusivas para casais</li>
+                                <li><i class="fas fa-check-circle"></i> Mimos especiais</li>
+                                <li><i class="fas fa-check-circle"></i> A partir de R$ 299 (casal)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane" id="aventura">
+                        <div class="package-details">
+                            <h3>Aventura Extrema</h3>
+                            <p>Para os corajosos! Rapel, tirolesa, trilhas noturnas e muito mais adrenalina.</p>
+                            <ul class="package-features">
+                                <li><i class="fas fa-check-circle"></i> Equipamentos de segurança inclusos</li>
+                                <li><i class="fas fa-check-circle"></i> Guias especializados em esportes radicais</li>
+                                <li><i class="fas fa-check-circle"></i> Seguro-aventura</li>
+                                <li><i class="fas fa-check-circle"></i> A partir de R$ 229</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="section testimonials-section" id="depoimentos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">O que dizem nossos viajantes</span>
+                <h2 class="section-title">Depoimentos Reais</h2>
+                <p class="section-description">Aventuras que marcaram a vida de quem viajou com a gente!</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p>"A viagem bate e volta para a serra foi sensacional! Custo-benefício incrível e o guia era super animado. Voltarei com certeza!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Carlos Silva</h4>
+                            <span>Aventureiro, 28 anos</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p>"O pacote para casais foi um presente de aniversário perfeito! Tudo organizado, romântico e dentro do nosso orçamento. Amamos!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Ana e Pedro</h4>
+                            <span>Casal, 32 e 34 anos</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p>"Como só tenho feriados para viajar, a Rafa Tour salvou! O roteiro de 3 dias foi intenso e aproveitamos cada minuto. Já reservei a próxima!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Juliana Costa</h4>
+                            <span>Professora, 41 anos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section contact-section" id="contato">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2 class="contact-title">Pronto para sua próxima aventura?</h2>
+                    <p class="contact-description">Entre em contato e vamos planejar a viagem dos seus sonhos (sem sonhar com a fatura do cartão depois)!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Telefone / WhatsApp</h4>
+                                <p>(11) 99999-9999</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>E-mail</h4>
+                                <p>contato@rafatour.com.br</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Atendimento</h4>
+                                <p>Segunda a Sábado: 8h às 20h</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Seu nome" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" placeholder="Seu e-mail" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" placeholder="Seu WhatsApp">
+                        </div>
+                        
+                        <div class="form-group">
+                            <select required>
+                                <option value="" disabled selected>Interesse principal</option>
+                                <option value="bate-volta">Bate e Volta</option>
+                                <option value="feriado">Feriados</option>
+                                <option value="casal">Pacote para Casais</option>
+                                <option value="aventura">Aventura Extrema</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea rows="4" placeholder="Conte mais sobre sua viagem dos sonhos..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">✈️</span>
+                        <span class="logo-text">Rafa <span class="logo-highlight">Tour</span></span>
+                    </a>
+                    <p class="footer-description">Viagens econômicas com experiências incríveis! A aventura perfeita para seu bolso e seu coração.</p>
+                    
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#destinos">Destinos</a></li>
+                        <li><a href="#pacotes">Pacotes</a></li>
+                        <li><a href="#depoimentos">Depoimentos</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Destinos Populares</h4>
+                    <ul>
+                        <li><a href="#">Serra do Mar</a></li>
+                        <li><a href="#">Praias Secretas</a></li>
+                        <li><a href="#">Montanhas</a></li>
+                        <li><a href="#">Cachoeiras</a></li>
+                        <li><a href="#">Roteiros Românticos</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>Fique por dentro!</h4>
+                    <p>Receba ofertas exclusivas e dicas de viagem.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Seu e-mail">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Rafa Tour. Todos os direitos reservados. Viagens econômicas com alma aventureira!</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="/js/main.js"></script>
+</body>
+</html>
